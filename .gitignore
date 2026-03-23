@@ -1,0 +1,5 @@
+raw_pages/
+retreat_urls.txt
+__pycache__/
+*.pyc
+.env
